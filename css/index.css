@@ -1,0 +1,77 @@
+
+.header {
+    background-color: #FFFFFC;
+    height:90vh;
+}
+
+.header-links {
+    background-color: #061A40;
+    height:40vh;
+}
+
+.headline {
+    padding:25vh;
+}
+
+.headline h1{
+    color: #061A40;
+    text-align: center;
+}
+
+.headline h3 {
+    text-align: center;
+}
+
+.main-image {
+    height: 25%;
+}
+
+#work-experience {
+    padding-top: 20vh;
+    padding-bottom: 7vh;
+}
+
+#interest {
+    padding-top:20vh;
+    padding-bottom:5vh;
+}
+
+#work-experience .row {
+    margin: 0 5vh;
+}
+#current-position {
+    background-color: #2541B2;
+    height: 80vh;
+    color: white;
+    padding:7vh;
+    margin:3vh;
+}
+
+#past-positions {
+    margin: 3vh;
+}
+
+#academics {
+    padding: 25vh;
+    padding-bottom:15vh;
+}
+
+#graduation-cap {
+    padding-top: 5vh;
+    max-height: 20vh;
+}
+
+.footer {
+    background-color: #000103;
+    color: white;
+    padding-bottom: 20vh;
+    margin-top: 20vh;
+}
+
+#contact-form {
+    padding:0 25vh;
+}
+
+.form-group {
+    padding-top: 5vh;
+}
