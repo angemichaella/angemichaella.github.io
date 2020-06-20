@@ -2,10 +2,14 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="34442848-9177-47ba-a4e7-fa7e79218956" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/css/index.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/js/index.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/connect.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/graduation-cap.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/main.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/mi-transparent-sm.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/mi-transparent.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/mi.jpg" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -66,7 +70,9 @@
       <workItem from="1579049296950" duration="16634000" />
       <workItem from="1579563028004" duration="984000" />
       <workItem from="1580000289516" duration="980000" />
-      <workItem from="1592100670142" duration="792000" />
+      <workItem from="1592100670142" duration="1303000" />
+      <workItem from="1592277501446" duration="28000" />
+      <workItem from="1592578780872" duration="7725000" />
     </task>
     <servers />
   </component>
@@ -74,13 +80,9 @@
     <option name="version" value="1" />
   </component>
   <component name="WindowStateProjectService">
-    <state x="320" y="106" key="#Inspections" timestamp="1579062631971">
+    <state x="385" y="182" key="search.everywhere.popup" timestamp="1592277513989">
       <screen x="0" y="23" width="1440" height="835" />
     </state>
-    <state x="320" y="106" key="#Inspections/0.23.1440.835@0.23.1440.835" timestamp="1579062631971" />
-    <state x="385" y="182" key="search.everywhere.popup" timestamp="1580007751361">
-      <screen x="0" y="23" width="1440" height="835" />
-    </state>
-    <state x="385" y="182" key="search.everywhere.popup/0.23.1440.835@0.23.1440.835" timestamp="1580007751361" />
+    <state x="385" y="182" key="search.everywhere.popup/0.23.1440.835@0.23.1440.835" timestamp="1592277513989" />
   </component>
 </project>

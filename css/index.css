@@ -1,29 +1,65 @@
 
 .header {
-    background-color: #FFFFFC;
     height:90vh;
 }
 
 .header-links {
-    background-color: #061A40;
+    background-color: #FFB30F;
     height:40vh;
+    color: #0B0500;
 }
 
 .headline {
-    padding:25vh;
+    padding:15vh;
 }
 
-.headline h1{
-    color: #061A40;
+.headline h1, h3 {
     text-align: center;
 }
 
-.headline h3 {
-    text-align: center;
-}
-
-.main-image {
+.main-image img{
+    width:25%;
     height: 25%;
+    border-radius: 50%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 10vh;
+}
+
+
+blockquote{
+    font-size: 20px;
+    /*border-left: 15px solid rgba(11, 5, 0, 0.7);*/
+    margin: auto;
+    quotes: "\201C""\201D""\2018""\2019";
+    padding: 20px 20px;
+    padding-top: 5%;
+    line-height: 1.4;
+    max-width: 60%;
+}
+
+blockquote:before {
+    content: open-quote;
+    display: inline;
+    height: 0;
+    line-height: 0;
+    left: -10px;
+    position: relative;
+    top: 30px;
+    color: #0B0500;
+    font-size: 2em;
+}
+
+blockquote p{
+    margin: 0;
+}
+
+blockquote footer{
+    margin:0;
+    text-align: right;
+    font-size: 1em;
+    font-style: italic;
 }
 
 #work-experience {
@@ -40,25 +76,24 @@
     margin: 0 5vh;
 }
 #current-position {
-    background-color: #2541B2;
+    background-color: #0353A4;
     height: 80vh;
     color: white;
     padding:7vh;
     margin:3vh;
 }
 
+#current-position h3{
+    text-align: left;
+}
+
 #past-positions {
     margin: 3vh;
 }
 
-#academics {
-    padding: 25vh;
+#extra-work {
+    padding: 20vh;
     padding-bottom:15vh;
-}
-
-#graduation-cap {
-    padding-top: 5vh;
-    max-height: 20vh;
 }
 
 .footer {
@@ -68,10 +103,9 @@
     margin-top: 20vh;
 }
 
-#contact-form {
-    padding:0 25vh;
-}
 
-.form-group {
-    padding-top: 5vh;
+.footer-links {
+    background-color: #FDFDFF;
+    height: 40vh;
+    margin: auto;
 }
