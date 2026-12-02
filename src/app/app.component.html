@@ -1,0 +1,70 @@
+<main class="wrap">
+  <header class="intro">
+    <img class="photo" [src]="p.photo" [alt]="p.name" width="120" height="120" />
+    <div>
+      <h1>{{ p.name }}</h1>
+      <p class="title">{{ p.title }}</p>
+      <p class="muted">{{ p.tagline }}</p>
+      <p class="muted">{{ p.location }}</p>
+      <nav class="links">
+        <a [href]="'mailto:' + p.email">Email</a>
+        @for (l of p.links; track l.url) {
+          <a [href]="l.url" target="_blank" rel="noopener">{{ l.label }}</a>
+        }
+        <a [href]="p.resume" target="_blank">Résumé</a>
+      </nav>
+      <p class="badge"><span class="dot"></span>{{ p.openTo }}</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>Selected projects</h2>
+    <div class="cards">
+      @for (pr of p.projects; track pr.name) {
+        <article class="card">
+          <span class="muted">{{ pr.kind }}</span>
+          <h3>{{ pr.name }}</h3>
+          <p>{{ pr.description }}</p>
+          <div class="tags">@for (t of pr.tags; track t) { <span>{{ t }}</span> }</div>
+          @if (pr.url) { <a class="more" [href]="pr.url" target="_blank" rel="noopener">View on GitHub →</a> }
+        </article>
+      }
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="row">
+      <h3>{{ p.education.degree }}</h3><span class="muted">{{ p.education.year }}</span>
+    </div>
+    <p class="muted">{{ p.education.school }}</p>
+    <p class="muted">{{ p.languages }}</p>
+  </section>
+
+  <section>
+    <h2>Topics I'm exploring</h2>
+    @for (t of p.topics; track t.title) {
+      <a class="topic" [href]="t.url" target="_blank" rel="noopener">
+        <h3>{{ t.title }} <span class="arrow">↗</span></h3>
+        <p class="muted">{{ t.summary }}</p>
+      </a>
+    }
+  </section>
+
+  <section id="contact">
+    <h2>Let's talk</h2>
+    <p>Have an idea, a question or an article to share? Drop me a note — I read everything.</p>
+    <form class="contact" (ngSubmit)="send()">
+      <div class="two">
+        <input name="name" [(ngModel)]="form.name" placeholder="Your name" maxlength="100" required />
+        <input name="email" type="email" [(ngModel)]="form.email" placeholder="Your email" maxlength="200" required />
+      </div>
+      <textarea name="message" [(ngModel)]="form.message" rows="5" placeholder="Your message" maxlength="3000" required></textarea>
+      <button type="submit" [disabled]="status() === 'sending'">{{ status() === 'sending' ? 'Sending…' : 'Send message' }}</button>
+      @if (status() === 'sent') { <p class="ok">Thanks — your message is on its way. I'll get back to you soon.</p> }
+      @if (status() === 'error') { <p class="err">Please fill in every field with a valid email, then try again.</p> }
+    </form>
+  </section>
+
+  <footer class="muted">© {{ year }} {{ p.name }}</footer>
+</main>
